@@ -1,0 +1,52 @@
+{
+  "campaign_type": {
+    "classes": [
+      "Display",
+      "Search",
+      "Shopping",
+      "Video"
+    ],
+    "mapping": {
+      "Display": 0,
+      "Search": 1,
+      "Shopping": 2,
+      "Video": 3
+    }
+  },
+  "industry": {
+    "classes": [
+      "E-commerce",
+      "EdTech",
+      "Fintech",
+      "Healthcare",
+      "SaaS"
+    ],
+    "mapping": {
+      "E-commerce": 0,
+      "EdTech": 1,
+      "Fintech": 2,
+      "Healthcare": 3,
+      "SaaS": 4
+    }
+  },
+  "country": {
+    "classes": [
+      "Australia",
+      "Canada",
+      "Germany",
+      "India",
+      "UAE",
+      "UK",
+      "USA"
+    ],
+    "mapping": {
+      "Australia": 0,
+      "Canada": 1,
+      "Germany": 2,
+      "India": 3,
+      "UAE": 4,
+      "UK": 5,
+      "USA": 6
+    }
+  }
+}

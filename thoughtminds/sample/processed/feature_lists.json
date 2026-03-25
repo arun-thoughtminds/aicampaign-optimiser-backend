@@ -1,0 +1,136 @@
+{
+  "model1_impressions": {
+    "features": [
+      "ad_spend",
+      "campaign_type",
+      "industry",
+      "country",
+      "month",
+      "quarter",
+      "weekday_num",
+      "week_of_year",
+      "holiday",
+      "is_weekend",
+      "ad_spend_log",
+      "month_sin",
+      "month_cos",
+      "weekday_sin",
+      "weekday_cos",
+      "week_sin",
+      "week_cos",
+      "is_q4",
+      "spend_vs_industry"
+    ],
+    "target": "impressions",
+    "train_shape": [
+      576,
+      20
+    ],
+    "test_shape": [
+      144,
+      20
+    ]
+  },
+  "model2_clicks": {
+    "features": [
+      "ad_spend",
+      "campaign_type",
+      "industry",
+      "country",
+      "month",
+      "quarter",
+      "weekday_num",
+      "week_of_year",
+      "holiday",
+      "is_weekend",
+      "ad_spend_log",
+      "month_sin",
+      "month_cos",
+      "weekday_sin",
+      "weekday_cos",
+      "week_sin",
+      "week_cos",
+      "is_q4",
+      "spend_vs_industry",
+      "impressions"
+    ],
+    "target": "clicks",
+    "train_shape": [
+      576,
+      21
+    ],
+    "test_shape": [
+      144,
+      21
+    ]
+  },
+  "model3_conversions": {
+    "features": [
+      "ad_spend",
+      "campaign_type",
+      "industry",
+      "country",
+      "month",
+      "quarter",
+      "weekday_num",
+      "week_of_year",
+      "holiday",
+      "is_weekend",
+      "ad_spend_log",
+      "month_sin",
+      "month_cos",
+      "weekday_sin",
+      "weekday_cos",
+      "week_sin",
+      "week_cos",
+      "is_q4",
+      "spend_vs_industry",
+      "impressions",
+      "clicks"
+    ],
+    "target": "conversions",
+    "train_shape": [
+      576,
+      22
+    ],
+    "test_shape": [
+      144,
+      22
+    ]
+  },
+  "model4_revenue": {
+    "features": [
+      "ad_spend",
+      "campaign_type",
+      "industry",
+      "country",
+      "month",
+      "quarter",
+      "weekday_num",
+      "week_of_year",
+      "holiday",
+      "is_weekend",
+      "ad_spend_log",
+      "month_sin",
+      "month_cos",
+      "weekday_sin",
+      "weekday_cos",
+      "week_sin",
+      "week_cos",
+      "is_q4",
+      "spend_vs_industry",
+      "impressions",
+      "clicks",
+      "conversions"
+    ],
+    "target": "revenue",
+    "train_shape": [
+      576,
+      23
+    ],
+    "test_shape": [
+      144,
+      23
+    ]
+  }
+}
